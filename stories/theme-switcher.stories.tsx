@@ -12,7 +12,7 @@ const meta: Meta<typeof ThemeSwitcher> = {
     layout: "centered",
     docs: {
       description: {
-        component: "One-click toggle between Lavender Dawn (light) and Lavender Moon (dark) themes. Shows a Sun icon in dark mode and Moon icon in light mode. Must be wrapped in a ThemeProvider.",
+        component: "One-click toggle between light and dark themes. Shows a Sun icon in dark mode and Moon icon in light mode. Must be wrapped in a ThemeProvider.",
       },
     },
   },

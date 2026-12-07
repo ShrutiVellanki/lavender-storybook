@@ -6,7 +6,7 @@
 
 @layer base {
   :root {
-    /* Primitive — colour (Dawn). Theme remaps these; semantic colour does not.
+    /* Primitive — colour (light). Theme remaps these; semantic colour does not.
        Matches shrutivellanki.com: monochrome ink on paper, one pale-yellow
        accent for fills, and the "-ink" lavender accents for role colour so
        small text meets WCAG AA (4.5:1) on paper. */

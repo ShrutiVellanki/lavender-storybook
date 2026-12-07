@@ -44,10 +44,10 @@ const preview = {
   decorators: [
     withThemeByClassName({
       themes: {
-        "Lavender Dawn": "",
-        "Lavender Moon": "dark",
+        "Light": "",
+        "Dark": "dark",
       },
-      defaultTheme: "Lavender Dawn",
+      defaultTheme: "Light",
     }),
   ],
 }

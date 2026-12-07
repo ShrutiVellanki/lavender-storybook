@@ -13,7 +13,7 @@ tokens/              CSS custom properties on :root / .dark
   ├── Semantic       background, foreground, primary, border, ring…
   ├── Chart          chart-1 through chart-5 (data-viz palette)
   ├── Sidebar        sidebar-background, sidebar-primary, sidebar-border…
-  └── Extended       lavenderDawn.* / lavenderMoon.* (fixed-hex)
+  └── Primitive      colour-* raw palette (remapped by .dark)
         │
         ▼
 tailwind.config.ts   Maps tokens → Tailwind utilities
@@ -39,9 +39,9 @@ Three layers that allow components to work across themes with zero conditional l
 
 | Layer | Example | Purpose |
 |-------|---------|---------|
-| **Semantic** | `--primary`, `--border`, `--muted` | Theme-aware — swaps between Dawn/Moon automatically |
+| **Semantic** | `--primary`, `--border`, `--muted` | Theme-aware — swaps between light/dark automatically |
 | **Chart** | `--chart-1` … `--chart-5` | Data-viz colors tuned for contrast in both themes |
-| **Extended** | `lavenderDawn.iris`, `lavenderMoon.foam` | Fixed-hex values for when you need a specific color regardless of theme |
+| **Primitive** | `--colour-iris`, `--colour-foam` | Raw palette values; `.dark` remaps them, semantic tokens alias them |
 
 Themes are controlled by the `dark` class on the document root. No JavaScript runtime cost.
 
@@ -59,7 +59,7 @@ src/components/ui/Button/
 
 - **Variant logic** separated into `*.styles.ts` for maintainability
 - **`cn()` utility** enables safe class overrides without specificity issues
-- **Theme tokens** used for all colors — components adapt to Dawn/Moon automatically
+- **Theme tokens** used for all colors — components adapt to light/dark automatically
 
 ## Accessibility
 
@@ -74,7 +74,7 @@ Every component has an autodocs page with:
 - Interactive controls for prop exploration
 - Multiple story variants showing real-world usage
 - Interaction tests (`play` functions) that run headlessly in CI
-- Theme switching via the toolbar (Lavender Dawn / Lavender Moon)
+- Theme switching via the toolbar (Light / Dark)
 
 The Storybook also includes:
 - **Welcome** — foundation, problems, why it matters for finance
@@ -129,7 +129,7 @@ src/
 ├── lib/
 │   └── utils.ts            # cn() helper
 └── styles/
-    └── globals.css          # Tailwind base + theme tokens (Dawn + Moon)
+    └── globals.css          # Tailwind base + theme tokens (light + dark)
 stories/
 ├── Welcome.mdx              # Foundation, problems, why it matters for finance
 ├── tokens/                  # Colour and Theming, Typography, Size, Space, Shape
