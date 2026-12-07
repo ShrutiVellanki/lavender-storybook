@@ -75,7 +75,7 @@ export function Pagination({
               btnBase,
               "min-w-[var(--size-sm)] h-[var(--size-sm)] px-2",
               page === currentPage
-                ? "bg-primary/10 text-primary"
+                ? "bg-primary text-primary-foreground border-2 border-border"
                 : "text-muted-foreground hover:text-foreground hover:bg-accent",
             )}
           >

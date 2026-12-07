@@ -10,7 +10,7 @@ export const Swatch = ({ color, label }) => (
         height: 72,
         borderRadius: 'var(--radius)',
         background: color,
-        border: '1px solid var(--color-border)',
+        border: '2px solid var(--color-border)',
       }}
     />
     <div className="text-label text-muted-foreground" style={{ marginTop: 8 }}>
@@ -31,9 +31,11 @@ export const Swatches = ({ items }) => (
 
 ## Theme switching
 
-Lavender Dawn is light. Lavender Moon is dark. In Storybook, switch them from the toolbar. In product, `ThemeSwitcher` adds or removes `class="dark"` on the document. `.dark` remaps `--colour-*` primitives only, so semantic `--color-*` tokens keep the same names and follow the theme without component changes.
+The palette follows [shrutivellanki.com](https://www.shrutivellanki.com/): ink on paper, one pale-yellow accent for fills, and lavender accents for role colour. Lavender Dawn is light. Lavender Moon is dark. In Storybook, switch them from the toolbar. In product, `ThemeSwitcher` adds or removes `class="dark"` on the document. `.dark` remaps `--colour-*` primitives only, so semantic `--color-*` tokens keep the same names and follow the theme without component changes.
 
-`--colour-*` primitives are the raw scale. `--color-*` semantic tokens alias those primitives by role: `--color-background` is `--colour-base`, `--color-success` is `--colour-pine`, `--color-focus` is `--colour-iris`.
+`--colour-*` primitives are the raw scale. `--color-*` semantic tokens alias those primitives by role: `--color-background` is `--colour-base`, `--color-success` is `--colour-foam`, `--color-focus` is `--colour-ink`, `--primary` is `--colour-accent-soft`.
+
+Role colours in Dawn use the darker "-ink" shade of each lavender accent so small text on paper meets WCAG AA (4.5:1). Moon uses the light pastels, which clear AA on near-black. Chart colours use the vivid accents because they are fills, not text.
 
 ---
 
@@ -41,20 +43,24 @@ Lavender Dawn is light. Lavender Moon is dark. In Storybook, switch them from th
 
 <Swatches
   items={[
-    { label: '--colour-base', color: '#fafafc' },
+    { label: '--colour-base', color: '#ffffff' },
     { label: '--colour-surface', color: '#ffffff' },
-    { label: '--colour-overlay', color: '#f3f2f7' },
-    { label: '--colour-muted', color: '#9893a5' },
-    { label: '--colour-text', color: '#575279' },
-    { label: '--colour-love', color: '#b4637a' },
-    { label: '--colour-gold', color: '#ea9d34' },
-    { label: '--colour-rose', color: '#d7827e' },
-    { label: '--colour-pine', color: '#286983' },
-    { label: '--colour-foam', color: '#56949f' },
-    { label: '--colour-iris', color: '#907aa9' },
-    { label: '--colour-highlight-low', color: '#efeef5' },
-    { label: '--colour-highlight-med', color: '#dfdee8' },
-    { label: '--colour-highlight-high', color: '#d0cfd9' },
+    { label: '--colour-band', color: '#f3f3f1' },
+    { label: '--colour-ink', color: '#0a0a0a' },
+    { label: '--colour-text', color: '#0a0a0a' },
+    { label: '--colour-muted', color: '#4d4d4d' },
+    { label: '--colour-accent', color: '#ffd400' },
+    { label: '--colour-accent-soft', color: '#fff0a3' },
+    { label: '--colour-accent-soft-hover', color: '#ffe680' },
+    { label: '--colour-love', color: '#a85570' },
+    { label: '--colour-gold', color: '#9a6511' },
+    { label: '--colour-rose', color: '#a35450' },
+    { label: '--colour-pine', color: '#7a6375' },
+    { label: '--colour-foam', color: '#527a63' },
+    { label: '--colour-iris', color: '#7a6395' },
+    { label: '--colour-highlight-low', color: '#f3f3f1' },
+    { label: '--colour-highlight-med', color: '#e6e6e3' },
+    { label: '--colour-highlight-high', color: '#d4d4d0' },
   ]}
 />
 
@@ -64,20 +70,24 @@ Lavender Dawn is light. Lavender Moon is dark. In Storybook, switch them from th
 
 <Swatches
   items={[
-    { label: '--colour-base', color: '#1e1e2e' },
-    { label: '--colour-surface', color: '#262639' },
-    { label: '--colour-overlay', color: '#2f2f44' },
-    { label: '--colour-muted', color: '#6e6c88' },
-    { label: '--colour-text', color: '#cdcce0' },
-    { label: '--colour-love', color: '#d4708a' },
-    { label: '--colour-gold', color: '#d9ae6e' },
-    { label: '--colour-rose', color: '#d29290' },
-    { label: '--colour-pine', color: '#3a84a4' },
-    { label: '--colour-foam', color: '#89bcc6' },
-    { label: '--colour-iris', color: '#af9ad2' },
-    { label: '--colour-highlight-low', color: '#282842' },
-    { label: '--colour-highlight-med', color: '#3a3a54' },
-    { label: '--colour-highlight-high', color: '#4c4c65' },
+    { label: '--colour-base', color: '#0a0a0a' },
+    { label: '--colour-surface', color: '#161616' },
+    { label: '--colour-band', color: '#1b1b1b' },
+    { label: '--colour-ink', color: '#f5f5f5' },
+    { label: '--colour-text', color: '#f5f5f5' },
+    { label: '--colour-muted', color: '#b3b3b3' },
+    { label: '--colour-accent', color: '#ffd400' },
+    { label: '--colour-accent-soft', color: '#fff0a3' },
+    { label: '--colour-accent-soft-hover', color: '#ffe680' },
+    { label: '--colour-love', color: '#f082a0' },
+    { label: '--colour-gold', color: '#fad49a' },
+    { label: '--colour-rose', color: '#f0ada9' },
+    { label: '--colour-pine', color: '#ccb0c6' },
+    { label: '--colour-foam', color: '#a8d4b8' },
+    { label: '--colour-iris', color: '#d4bdef' },
+    { label: '--colour-highlight-low', color: '#1b1b1b' },
+    { label: '--colour-highlight-med', color: '#2e2e2e' },
+    { label: '--colour-highlight-high', color: '#4d4d4d' },
   ]}
 />
 
@@ -91,6 +101,8 @@ Lavender Dawn is light. Lavender Moon is dark. In Storybook, switch them from th
     { label: '--color-surface', color: 'var(--color-surface)' },
     { label: '--color-text', color: 'var(--color-text)' },
     { label: '--color-border', color: 'var(--color-border)' },
+    { label: '--color-divider', color: 'var(--color-divider)' },
+    { label: '--primary', color: 'var(--primary)' },
     { label: '--color-icon', color: 'var(--color-icon)' },
   ]}
 />

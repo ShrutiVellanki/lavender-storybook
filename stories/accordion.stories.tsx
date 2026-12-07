@@ -41,15 +41,15 @@ export const Playground: Story = {
         <AccordionItem value="two">
           <AccordionTrigger>Can I open multiple items?</AccordionTrigger>
           <AccordionContent>
-            Use <code className="text-primary">type="multiple"</code> on
+            Use <code className="font-semibold text-foreground">type="multiple"</code> on
             Accordion to allow multiple panels open at once.
           </AccordionContent>
         </AccordionItem>
         <AccordionItem value="three">
           <AccordionTrigger>How do I control it?</AccordionTrigger>
           <AccordionContent>
-            Pass <code className="text-primary">value</code> and{" "}
-            <code className="text-primary">onValueChange</code> for controlled
+            Pass <code className="font-semibold text-foreground">value</code> and{" "}
+            <code className="font-semibold text-foreground">onValueChange</code> for controlled
             mode.
           </AccordionContent>
         </AccordionItem>

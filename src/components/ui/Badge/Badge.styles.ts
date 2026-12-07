@@ -1,9 +1,9 @@
 import { BadgeVariant } from "./Badge.types"
 
 export const variantClasses: Record<BadgeVariant, string> = {
-  primary: "border-transparent bg-primary/10 text-primary",
+  primary: "border-border bg-primary text-primary-foreground",
   secondary: "border-transparent bg-secondary text-secondary-foreground",
-  danger: "border-transparent bg-destructive/10 text-destructive",
-  success: "border-transparent bg-chart-2/10 text-chart-2",
-  warning: "border-transparent bg-chart-4/10 text-chart-4",
+  danger: "border-destructive bg-transparent text-destructive",
+  success: "border-success bg-transparent text-success",
+  warning: "border-warning bg-transparent text-warning",
 }

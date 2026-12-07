@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,300..800;1,300..800&display=swap");
 
 @tailwind base;
 @tailwind components;
@@ -6,29 +6,44 @@
 
 @layer base {
   :root {
-    /* Primitive — colour (Dawn). Theme remaps these; semantic colour does not. */
-    --colour-base: #fafafc;
+    /* Primitive — colour (Dawn). Theme remaps these; semantic colour does not.
+       Matches shrutivellanki.com: monochrome ink on paper, one pale-yellow
+       accent for fills, and the "-ink" lavender accents for role colour so
+       small text meets WCAG AA (4.5:1) on paper. */
+    --colour-base: #ffffff;
     --colour-surface: #ffffff;
-    --colour-overlay: #f3f2f7;
-    --colour-muted: #9893a5;
-    --colour-text: #575279;
-    --colour-love: #b4637a;
-    --colour-gold: #ea9d34;
-    --colour-rose: #d7827e;
-    --colour-pine: #286983;
-    --colour-foam: #56949f;
-    --colour-iris: #907aa9;
-    --colour-highlight-low: #efeef5;
-    --colour-highlight-med: #dfdee8;
-    --colour-highlight-high: #d0cfd9;
-    --colour-on-primary: #ffffff;
+    --colour-overlay: #ffffff;
+    --colour-band: #f3f3f1;
+    --colour-muted: #4d4d4d;
+    --colour-text: #0a0a0a;
+    --colour-ink: #0a0a0a;
+    --colour-accent: #ffd400;
+    --colour-accent-soft: #fff0a3;
+    --colour-accent-soft-hover: #ffe680;
+    --colour-love: #a85570;
+    --colour-gold: #9a6511;
+    --colour-rose: #a35450;
+    --colour-pine: #7a6375;
+    --colour-foam: #527a63;
+    --colour-iris: #7a6395;
+    --colour-highlight-low: #f3f3f1;
+    --colour-highlight-med: #e6e6e3;
+    --colour-highlight-high: #d4d4d0;
+    --colour-on-primary: #0a0a0a;
     --colour-on-destructive: #ffffff;
     --colour-on-success: #ffffff;
-    --colour-on-warning: #575279;
+    --colour-on-warning: #ffffff;
     --colour-on-info: #ffffff;
 
+    /* Data-viz fills: the vivid lavender accents (fills, not text). */
+    --colour-chart-iris: #907aa9;
+    --colour-chart-foam: #6e9a82;
+    --colour-chart-gold: #ea9d34;
+    --colour-chart-love: #b4637a;
+    --colour-chart-rose: #d7827e;
+
     /* Primitive — type. 100 = 16px. */
-    --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-sans: "Atkinson Hyperlegible Next", ui-sans-serif, system-ui, -apple-system, sans-serif;
     --text-size-50: 0.75rem;
     --text-size-75: 0.875rem;
     --text-size-100: 1rem;
@@ -36,10 +51,11 @@
     --text-weight-regular: 400;
     --text-weight-medium: 500;
     --text-weight-semibold: 600;
+    --text-weight-bold: 700;
     --text-leading-none: 1;
     --text-leading-tight: 1.25;
     --text-leading-loose: 1.6;
-    --text-tracking-tight: -0.01em;
+    --text-tracking-tight: -0.015em;
 
     /* Primitive — space. 100 = 8px. 4px increments from 0–96px. */
     --space-0: 0;
@@ -98,12 +114,12 @@
     --size-viewport-regular: (min-width: 768px);
     --size-viewport-wide: (min-width: 1280px);
 
-    /* Primitive — radius. Large is 10px. */
+    /* Primitive — radius. Large is 12px, the portfolio's card radius. */
     --radius-none: 0;
     --radius-xs: 0.25rem;
     --radius-sm: 0.375rem;
     --radius-md: 0.5rem;
-    --radius-lg: 0.625rem;
+    --radius-lg: 0.75rem;
     --radius-xl: 1rem;
     --radius-full: 9999px;
     --radius-50: var(--radius-sm);
@@ -114,7 +130,8 @@
     --color-background: var(--colour-base);
     --color-surface: var(--colour-surface);
     --color-text: var(--colour-text);
-    --color-border: var(--colour-highlight-med);
+    --color-border: var(--colour-ink);
+    --color-divider: var(--colour-highlight-med);
     --color-icon: var(--colour-text);
     --background: var(--color-background);
     --surface: var(--color-surface);
@@ -126,24 +143,27 @@
     --card-foreground: var(--color-text);
     --popover: var(--colour-overlay);
     --popover-foreground: var(--color-text);
-    --primary: var(--colour-iris);
+    --primary: var(--colour-accent-soft);
+    --primary-hover: var(--colour-accent-soft-hover);
     --primary-foreground: var(--colour-on-primary);
     --secondary: var(--colour-highlight-low);
     --secondary-foreground: var(--color-text);
     --muted: var(--colour-highlight-low);
     --muted-foreground: var(--colour-muted);
     --accent: var(--colour-highlight-low);
+    --band: var(--colour-band);
+    --divider: var(--color-divider);
     --accent-foreground: var(--color-text);
     --input: var(--color-border);
 
     /* Semantic — colour: role */
-    --color-success: var(--colour-pine);
+    --color-success: var(--colour-foam);
     --color-success-foreground: var(--colour-on-success);
     --color-warning: var(--colour-gold);
     --color-warning-foreground: var(--colour-on-warning);
     --color-danger: var(--colour-love);
     --color-danger-foreground: var(--colour-on-destructive);
-    --color-info: var(--colour-foam);
+    --color-info: var(--colour-iris);
     --color-info-foreground: var(--colour-on-info);
     --success: var(--color-success);
     --success-foreground: var(--color-success-foreground);
@@ -161,12 +181,12 @@
     --color-active: var(--colour-highlight-med);
     --color-disabled: var(--colour-muted);
     --color-disabled-foreground: var(--colour-muted);
-    --color-focus: var(--colour-iris);
-    --color-chart-1: var(--colour-iris);
-    --color-chart-2: var(--colour-foam);
-    --color-chart-3: var(--colour-pine);
-    --color-chart-4: var(--colour-gold);
-    --color-chart-5: var(--colour-rose);
+    --color-focus: var(--colour-ink);
+    --color-chart-1: var(--colour-chart-iris);
+    --color-chart-2: var(--colour-chart-foam);
+    --color-chart-3: var(--colour-chart-gold);
+    --color-chart-4: var(--colour-chart-love);
+    --color-chart-5: var(--colour-chart-rose);
     --hover: var(--color-hover);
     --active: var(--color-active);
     --disabled: var(--color-disabled);
@@ -195,14 +215,14 @@
     --text-label-weight: var(--text-weight-medium);
     --text-label-leading: var(--text-leading-tight);
     --text-heading-size: var(--text-size-100);
-    --text-heading-weight: var(--text-weight-semibold);
+    --text-heading-weight: var(--text-weight-bold);
     --text-heading-leading: var(--text-leading-none);
     --text-heading-tracking: var(--text-tracking-tight);
     --text-number-size: var(--text-size-75);
     --text-number-weight: var(--text-weight-regular);
     --text-number-leading: var(--text-leading-none);
     --text-number-lg-size: var(--text-size-300);
-    --text-number-lg-weight: var(--text-weight-semibold);
+    --text-number-lg-weight: var(--text-weight-bold);
     --text-number-lg-leading: var(--text-leading-none);
 
     /* Semantic — size, shape */
@@ -210,34 +230,42 @@
     --size-md: var(--size-450);
     --size-lg: var(--size-500);
     --radius-control: var(--radius-lg);
-    --radius-card: var(--radius-xl);
+    --radius-card: var(--radius-lg);
     --radius-popover: var(--radius-lg);
-    --radius-dialog: var(--radius-xl);
+    --radius-dialog: var(--radius-lg);
     --radius-pill: var(--radius-full);
     --radius-circular: var(--radius-full);
     --radius: var(--radius-control);
   }
 
   .dark {
-    --colour-base: #1e1e2e;
-    --colour-surface: #262639;
-    --colour-overlay: #2f2f44;
-    --colour-muted: #6e6c88;
-    --colour-text: #cdcce0;
-    --colour-love: #d4708a;
-    --colour-gold: #d9ae6e;
-    --colour-rose: #d29290;
-    --colour-pine: #3a84a4;
-    --colour-foam: #89bcc6;
-    --colour-iris: #af9ad2;
-    --colour-highlight-low: #282842;
-    --colour-highlight-med: #3a3a54;
-    --colour-highlight-high: #4c4c65;
-    --colour-on-primary: #1e1e2e;
-    --colour-on-destructive: #cdcce0;
-    --colour-on-success: #1e1e2e;
-    --colour-on-warning: #1e1e2e;
-    --colour-on-info: #1e1e2e;
+    --colour-base: #0a0a0a;
+    --colour-surface: #161616;
+    --colour-overlay: #161616;
+    --colour-band: #1b1b1b;
+    --colour-muted: #b3b3b3;
+    --colour-text: #f5f5f5;
+    --colour-ink: #f5f5f5;
+    --colour-love: #f082a0;
+    --colour-gold: #fad49a;
+    --colour-rose: #f0ada9;
+    --colour-pine: #ccb0c6;
+    --colour-foam: #a8d4b8;
+    --colour-iris: #d4bdef;
+    --colour-highlight-low: #1b1b1b;
+    --colour-highlight-med: #2e2e2e;
+    --colour-highlight-high: #4d4d4d;
+    --colour-on-primary: #0a0a0a;
+    --colour-on-destructive: #0a0a0a;
+    --colour-on-success: #0a0a0a;
+    --colour-on-warning: #0a0a0a;
+    --colour-on-info: #0a0a0a;
+    --colour-chart-iris: #d4bdef;
+    --colour-chart-foam: #a8d4b8;
+    --colour-chart-gold: #fad49a;
+    --colour-chart-love: #f082a0;
+    --colour-chart-rose: #f0ada9;
+    color-scheme: dark;
   }
 }
 
@@ -262,10 +290,15 @@
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
-    letter-spacing: -0.011em;
+    font-kerning: normal;
+    font-optical-sizing: auto;
     text-rendering: optimizeLegibility;
   }
+}
+
+@layer base {
+  h1, h2, h3, h4 { text-wrap: balance; }
+  p { text-wrap: pretty; }
 }
 
 @layer utilities {
@@ -276,8 +309,8 @@
 }
 
 ::selection {
-  background: var(--primary);
-  color: var(--primary-foreground);
+  background: var(--colour-accent);
+  color: #0a0a0a;
 }
 
 ::-webkit-scrollbar {
@@ -288,7 +321,7 @@
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: var(--border);
+  background: var(--colour-highlight-high);
   border-radius: var(--radius-pill);
 }
 ::-webkit-scrollbar-thumb:hover {
@@ -317,7 +350,7 @@
 .sbdocs td,
 .docs-story td {
   padding: 0.5rem 0.75rem;
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid var(--divider);
   color: var(--foreground);
 }
 
@@ -393,6 +426,7 @@
     --border: ButtonBorder;
     --input: ButtonBorder;
     --primary: Highlight;
+    --primary-hover: Highlight;
     --primary-foreground: HighlightText;
     --secondary: ButtonFace;
     --secondary-foreground: ButtonText;

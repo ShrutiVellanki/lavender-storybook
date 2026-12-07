@@ -4,6 +4,8 @@
 
 A themed, accessible React component library with a full design token system, dual-theme support, and comprehensive Storybook documentation.
 
+The visual language matches [shrutivellanki.com](https://www.shrutivellanki.com/): ink on paper, 2px ink outlines, a single pale-yellow accent (`#fff0a3`) for fills, pill-shaped buttons, 12px card radius, and Atkinson Hyperlegible Next as the only typeface.
+
 ## System Architecture
 
 ```

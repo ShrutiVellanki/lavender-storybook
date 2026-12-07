@@ -16,7 +16,7 @@ export function Loading({
         className,
       )}
     >
-      <Loader2 className="w-8 h-8 text-primary animate-spin" />
+      <Loader2 className="w-8 h-8 text-foreground animate-spin" />
       <p className="mt-3 text-body text-muted-foreground">{message}</p>
     </div>
   )

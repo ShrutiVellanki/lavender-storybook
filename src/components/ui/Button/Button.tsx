@@ -28,11 +28,11 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
         disabled={isDisabled}
         aria-busy={loading || undefined}
         className={cn(
-          "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-control",
+          "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-pill",
           "transition-all duration-150",
           "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1",
           "disabled:pointer-events-none disabled:opacity-50",
-          "active:scale-[0.98]",
+          "active:scale-[0.96]",
           "[&_svg]:h-4 [&_svg]:w-4 [&_svg]:shrink-0",
           variantClasses[variant],
           iconOnly ? iconOnlySizeClasses[size] : sizeClasses[size],
