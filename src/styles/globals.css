@@ -8,7 +8,7 @@
   :root {
     /* Primitive — colour (light). Theme remaps these; semantic colour does not.
        Matches shrutivellanki.com: monochrome ink on paper, one pale-yellow
-       accent for fills, and the "-ink" lavender accents for role colour so
+       accent for fills, and the "-ink" pastel accents for role colour so
        small text meets WCAG AA (4.5:1) on paper. */
     --colour-base: #ffffff;
     --colour-surface: #ffffff;
@@ -35,7 +35,7 @@
     --colour-on-warning: #ffffff;
     --colour-on-info: #ffffff;
 
-    /* Data-viz fills: the vivid lavender accents (fills, not text). */
+    /* Data-viz fills: the vivid pastel accents (fills, not text). */
     --colour-chart-iris: #907aa9;
     --colour-chart-foam: #6e9a82;
     --colour-chart-gold: #ea9d34;

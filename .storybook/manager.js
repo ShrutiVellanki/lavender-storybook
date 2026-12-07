@@ -1,8 +1,8 @@
 import { addons } from "@storybook/manager-api"
-import { lavenderTheme } from "./theme"
+import { highlighterTheme } from "./theme"
 
 addons.setConfig({
-  theme: lavenderTheme,
+  theme: highlighterTheme,
   sidebar: {
     filters: {
       hideInternalDocs: (item) => item.id !== "how-ai-was-used--docs",

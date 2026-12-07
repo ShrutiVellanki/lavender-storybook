@@ -5,9 +5,9 @@ import { create } from "@storybook/theming/create"
 const fontBase = '"Atkinson Hyperlegible Next", ui-sans-serif, system-ui, -apple-system, sans-serif'
 const fontCode = 'ui-monospace, SFMono-Regular, Menlo, monospace'
 
-export const lavenderTheme = create({
+export const highlighterTheme = create({
   base: "light",
-  brandTitle: "Lavender — Shruti Vellanki",
+  brandTitle: "Highlighter — Shruti Vellanki",
   brandUrl: "https://www.shrutivellanki.com/",
   brandTarget: "_blank",
 

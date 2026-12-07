@@ -31,11 +31,11 @@ export const Swatches = ({ items }) => (
 
 ## Theme switching
 
-The palette follows [shrutivellanki.com](https://www.shrutivellanki.com/): ink on paper, one pale-yellow accent for fills, and lavender accents for role colour. There are two themes, Light and Dark. In Storybook, switch between them from the toolbar. In product, `ThemeSwitcher` adds or removes `class="dark"` on the document. `.dark` remaps `--colour-*` primitives only, so semantic `--color-*` tokens keep the same names and follow the theme without component changes.
+The palette follows [shrutivellanki.com](https://www.shrutivellanki.com/): ink on paper, one pale-yellow accent for fills, and pastel accents for role colour. There are two themes, Light and Dark. In Storybook, switch between them from the toolbar. In product, `ThemeSwitcher` adds or removes `class="dark"` on the document. `.dark` remaps `--colour-*` primitives only, so semantic `--color-*` tokens keep the same names and follow the theme without component changes.
 
 `--colour-*` primitives are the raw scale. `--color-*` semantic tokens alias those primitives by role: `--color-background` is `--colour-base`, `--color-success` is `--colour-foam`, `--color-focus` is `--colour-ink`, `--primary` is `--colour-accent-soft`.
 
-Role colours in Light use the darker "-ink" shade of each lavender accent so small text on paper meets WCAG AA (4.5:1). Dark uses the light pastels, which clear AA on near-black. Chart colours use the vivid accents because they are fills, not text.
+Role colours in Light use the darker "-ink" shade of each pastel accent so small text on paper meets WCAG AA (4.5:1). Dark uses the light pastels, which clear AA on near-black. Chart colours use the vivid accents because they are fills, not text.
 
 ---
 

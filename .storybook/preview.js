@@ -1,12 +1,12 @@
 import "../src/styles/globals.css"
 import { withThemeByClassName } from "@storybook/addon-themes"
-import { lavenderTheme } from "./theme"
+import { highlighterTheme } from "./theme"
 
 /** @type { import('@storybook/react').Preview } */
 const preview = {
   parameters: {
     docs: {
-      theme: lavenderTheme,
+      theme: highlighterTheme,
     },
     options: {
       storySort: {
