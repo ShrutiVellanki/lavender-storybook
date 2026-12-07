@@ -1,4 +1,4 @@
-# Highlighter Design System
+# Highlighter UI
 
 **[Live Storybook](https://shrutivellanki.github.io/lavender-storybook/)**
 

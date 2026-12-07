@@ -7,7 +7,7 @@ const fontCode = 'ui-monospace, SFMono-Regular, Menlo, monospace'
 
 export const highlighterTheme = create({
   base: "light",
-  brandTitle: "Highlighter — Shruti Vellanki",
+  brandTitle: "Highlighter UI — Shruti Vellanki",
   brandUrl: "https://www.shrutivellanki.com/",
   brandTarget: "_blank",
 
