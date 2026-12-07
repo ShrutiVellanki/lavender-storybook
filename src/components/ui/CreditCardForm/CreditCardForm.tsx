@@ -118,7 +118,7 @@ const CardBack = ({ data }: { data: CreditCardData }) => {
           </div>
         </div>
         <p className="text-white/50 text-label">
-          This card is property of Lavender Finance. Misuse is subject to prosecution. If found, please return to the nearest branch.
+          This card is property of Brightside Finance. Misuse is subject to prosecution. If found, please return to the nearest branch.
         </p>
       </div>
       <div className="px-6 pb-5 flex justify-end">

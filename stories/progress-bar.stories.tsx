@@ -111,6 +111,18 @@ export const BudgetExample: Story = {
         variant={budgetVariant(45, 150)}
         valueFormatter={(v, m) => `$${v.toLocaleString()} / $${m.toLocaleString()}`}
       />
+      {/* Over budget: the bar stops at full, the label shows the real amount */}
+      <ProgressBar
+        value={342}
+        max={150}
+        label="Shopping"
+        variant={budgetVariant(342, 150)}
+        valueFormatter={(v, m) => `$${v.toLocaleString()} / $${m.toLocaleString()}`}
+      />
     </div>
   ),
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement)
+    await expect(canvas.getByText("$342 / $150")).toBeVisible()
+  },
 }
