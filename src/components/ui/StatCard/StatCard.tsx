@@ -16,7 +16,7 @@ export function StatCard({ label, value, trend, leadingIcon, className }: StatCa
           {label}
         </span>
         {leadingIcon && (
-          <span className="w-8 h-8 rounded-control bg-primary/8 flex items-center justify-center text-primary">
+          <span className="w-8 h-8 rounded-control border-2 border-border bg-primary flex items-center justify-center text-primary-foreground">
             {leadingIcon}
           </span>
         )}

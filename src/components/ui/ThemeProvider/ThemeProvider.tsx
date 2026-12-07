@@ -14,7 +14,7 @@ export const useTheme = () => {
 export const ThemeProvider: React.FC<ThemeProviderProps> = ({
   children,
   defaultTheme = "light",
-  storageKey = "lavender-theme",
+  storageKey = "highlighter-ui-theme",
 }) => {
   const [theme, setTheme] = useState<Theme>(() => {
     if (typeof window !== "undefined") {

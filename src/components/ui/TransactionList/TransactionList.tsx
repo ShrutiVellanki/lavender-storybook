@@ -128,7 +128,7 @@ export default function TransactionList({
             </thead>
             <tbody>
               {paginatedRows.map((t) => (
-                <tr key={t.id} className="border-b border-border/50 hover:bg-accent/30 transition-colors">
+                <tr key={t.id} className="border-b border-divider hover:bg-hover transition-colors">
                   <td className="py-3 px-3 first:pl-0 text-body text-foreground">{t.customerName}</td>
                   <td className="py-3 px-3 text-number text-foreground">
                     {formatCurrency(t.amountCents, t.currency)}

@@ -1,9 +1,13 @@
 import "../src/styles/globals.css"
 import { withThemeByClassName } from "@storybook/addon-themes"
+import { highlighterTheme } from "./theme"
 
 /** @type { import('@storybook/react').Preview } */
 const preview = {
   parameters: {
+    docs: {
+      theme: highlighterTheme,
+    },
     options: {
       storySort: {
         order: [
@@ -40,10 +44,10 @@ const preview = {
   decorators: [
     withThemeByClassName({
       themes: {
-        "Lavender Dawn": "",
-        "Lavender Moon": "dark",
+        "Light": "",
+        "Dark": "dark",
       },
-      defaultTheme: "Lavender Dawn",
+      defaultTheme: "Light",
     }),
   ],
 }

@@ -98,7 +98,7 @@ export function StarRating({
                 className={cn(
                   "h-5 w-5 transition-colors",
                   filled
-                    ? "fill-primary text-primary"
+                    ? "fill-primary text-foreground"
                     : "fill-transparent text-muted-foreground/40",
                 )}
               />

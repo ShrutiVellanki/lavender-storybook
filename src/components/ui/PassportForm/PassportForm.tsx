@@ -96,7 +96,7 @@ export default function PassportForm({ onSubmit, title = "Identity Verification"
           "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1",
           "active:scale-[0.98]",
           isValid
-            ? "bg-primary text-primary-foreground shadow-sm hover:bg-primary/90"
+            ? "border-2 border-border bg-primary text-primary-foreground hover:bg-primary-hover"
             : "bg-muted text-muted-foreground cursor-not-allowed",
         )}
       >

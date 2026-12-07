@@ -1,15 +1,15 @@
 import { ButtonVariant, ButtonSize } from "./Button.types"
 
 export const variantClasses: Record<ButtonVariant, string> = {
-  primary: "bg-primary text-primary-foreground shadow-sm hover:bg-primary/90",
-  secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80",
-  danger: "bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90",
+  primary: "border-2 border-border bg-primary text-primary-foreground hover:bg-primary-hover",
+  secondary: "border-2 border-border bg-background text-foreground hover:bg-hover",
+  danger: "border-2 border-destructive bg-destructive text-destructive-foreground hover:opacity-90",
 }
 
 export const sizeClasses: Record<ButtonSize, string> = {
-  small: "h-[var(--size-sm)] px-3 text-label",
-  medium: "h-[var(--size-md)] px-4 text-label",
-  large: "h-[var(--size-lg)] px-5 text-label",
+  small: "h-[var(--size-sm)] px-3 text-label font-semibold",
+  medium: "h-[var(--size-md)] px-4 text-label font-semibold",
+  large: "h-[var(--size-lg)] px-5 text-label font-semibold",
 }
 
 export const iconOnlySizeClasses: Record<ButtonSize, string> = {

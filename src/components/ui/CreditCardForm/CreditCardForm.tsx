@@ -186,7 +186,7 @@ export const CreditCardForm: React.FC<CreditCardFormProps> = ({ onSubmit, classN
         </div>
         <button
           type="submit"
-          className="w-full py-3 rounded-control text-label tracking-wide text-primary-foreground bg-gradient-to-r from-primary to-chart-3 hover:opacity-90 active:scale-[0.98] transition-all duration-200 shadow-lg"
+          className="w-full py-3 rounded-pill text-label font-semibold tracking-wide text-primary-foreground bg-primary border-2 border-border hover:bg-primary-hover active:scale-[0.96] transition-all duration-150"
         >
           Add Card
         </button>

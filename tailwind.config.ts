@@ -22,6 +22,7 @@ const config: Config = {
         primary: {
           DEFAULT: "var(--primary)",
           foreground: "var(--primary-foreground)",
+          hover: "var(--primary-hover)",
         },
         secondary: {
           DEFAULT: "var(--secondary)",
@@ -40,6 +41,8 @@ const config: Config = {
           foreground: "var(--destructive-foreground)",
         },
         border: "var(--border)",
+        divider: "var(--divider)",
+        band: "var(--band)",
         input: "var(--input)",
         ring: "var(--ring)",
         surface: "var(--surface)",
@@ -84,6 +87,13 @@ const config: Config = {
           border: "var(--sidebar-border)",
           ring: "var(--sidebar-ring)",
         },
+      },
+      // Portfolio signature: 2px ink outlines instead of soft 1px greys.
+      borderWidth: {
+        DEFAULT: "2px",
+      },
+      ringOffsetColor: {
+        DEFAULT: "var(--background)",
       },
       fontFamily: {
         sans: "var(--font-sans)",
