@@ -71,7 +71,25 @@
     <link href="./sb-addons/interactions-11/manager-bundle.js" rel="modulepreload" />
     
     <link href="./sb-addons/chromatic-com-storybook-12/manager-bundle.js" rel="modulepreload" />
-       
+    
+    <link href="./sb-addons/storybook-13/manager-bundle.js" rel="modulepreload" />
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet" />
+<style>
+  [data-item-id="how-ai-was-used--docs"] {
+    display: none !important;
+  }
+  /* Selected sidebar item: the portfolio's pale-yellow active-nav fill */
+  .sidebar-item[data-selected="true"] {
+    background: #fff0a3 !important;
+    color: #0a0a0a !important;
+    font-weight: 700;
+  }
+  .sidebar-item[data-selected="true"] svg { color: #0a0a0a !important; }
+  ::selection { background: #ffd400; color: #0a0a0a; }
+</style>
+ 
 
     <style>
       #storybook-root[hidden] {
@@ -177,6 +195,8 @@
         import './sb-addons/interactions-11/manager-bundle.js';
       
         import './sb-addons/chromatic-com-storybook-12/manager-bundle.js';
+      
+        import './sb-addons/storybook-13/manager-bundle.js';
       
       
       import './sb-manager/runtime.js';
